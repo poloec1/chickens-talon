@@ -56,6 +56,6 @@ read aloud debug: user.claude_read_debug()
 read aloud probe: user.claude_read_probe()
 
 # DICTATE (Claude's own dictation; Talon sleeps so it does not react to speech)
-dictate:
+hey listen:
 	speech.disable()
 	key(cmd-d)
