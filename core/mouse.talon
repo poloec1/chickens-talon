@@ -1,7 +1,7 @@
 os: mac
 -
 key(f6): tracking.control_toggle()
-key(ctrl-=): tracking.control_toggle()
+key(f13): tracking.control_toggle()
 eyes: tracking.control_toggle()
 
 mouse: tracking.control_toggle()
@@ -9,15 +9,6 @@ control off: user.mouse_sleep()
 zoom mouse: tracking.control_zoom_toggle()
 camera overlay: tracking.control_debug_toggle()
 calibration: tracking.calibrate()
-key(f19):
-    # close zoom if open
-    tracking.zoom_cancel()
-    mouse_click(0)
-    # close the mouse grid if open
-    user.grid_close()
-    # End any open drags
-    # Touch automatically ends left drags so this is for right drags specifically
-    user.mouse_drag_end()
 click:
     # close zoom if open
     tracking.zoom_cancel()

@@ -1,6 +1,5 @@
-os: mac
-- 
-key(ctrl-=): tracking.control_toggle()
+os: mac
+-
 key(f19):
     # close zoom if open
     tracking.zoom_cancel()

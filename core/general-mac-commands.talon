@@ -37,6 +37,7 @@ rename (it | that): user.menu_select('File|Rename')
 move (it | that): key(alt-cmd-v)
 delete (it | that): key(cmd-delete)
 new folder: key(shift-cmd-n)
+group them: key(ctrl-cmd-n)
 
 #FINDER NAVIGATION
 help menu: key(cmd-shift-?)
@@ -52,6 +53,11 @@ cleanup by name: user.menu_select('View|Clean Up By|Name')
 
 go recents: key(shift-cmd-f)
 go documents: key(shift-cmd-o)
+go repos:
+	key(cmd-shift-g)
+	sleep(500ms)
+	insert('~/Documents/repos')
+	key(enter)
 go desktop: key(shift-cmd-d)
 go downloads: key(alt-cmd-l)
 go home: key(shift-cmd-h)
@@ -60,6 +66,7 @@ go icloud: key(shift-cmd-i)
 go applications: key(shift-cmd-a)
 open it: key(cmd-down)
 search finder: key(cmd-f)
+find repo <user.text>: user.type_kebab(text)
 open with other: 
 	user.menu_select('File|Open With|Other…')
 	sleep(200ms)
