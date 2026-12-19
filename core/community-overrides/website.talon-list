@@ -1,0 +1,27 @@
+list: user.website
+os: mac
+-
+# Overrides community core/websites_and_search_engines/website.talon-list.
+talon home page: http://talonvoice.com
+talon slack: http://talonvoice.slack.com/messages/help
+talon wiki: https://talon.wiki/
+talon practice: https://chaosparrot.github.io/talon_practice/
+talon repository search: https://search.talonvoice.com/search/
+ringo documentation: https://github.com/david-tejada/rango/blob/main/readme.md
+amazon: https://www.amazon.com/
+dropbox: https://dropbox.com/
+google: https://www.google.com/
+google calendar: https://calendar.google.com
+google maps: https://maps.google.com/
+google scholar: https://scholar.google.com/
+gmail: https://mail.google.com/
+github: https://github.com/
+gist: https://gist.github.com/
+wikipedia: https://en.wikipedia.org/
+youtube: https://www.youtube.com/
+
+#QUEST AND CHILL
+middle earth: https://www.youtube.com/watch?v=d9YM_9CVmtc&ab_channel=ChillAstronaut
+seven kingdoms: https://www.youtube.com/watch?v=iTcQI_W76qM&t=1669s&ab_channel=ChillAstronautms
+Hyrule kingdom: https://www.youtube.com/watch?v=oCaOSz13h_o&ab_channel=GameChops
+

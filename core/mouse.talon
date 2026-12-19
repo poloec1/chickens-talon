@@ -2,7 +2,16 @@ os: mac
 -
 key(f6): tracking.control_toggle()
 key(f13): tracking.control_toggle()
+key(f20): tracking.control_toggle()
 eyes: tracking.control_toggle()
+key(alt-=):
+    # close zoom if open
+    tracking.zoom_cancel()
+    mouse_click(0)
+    # close the mouse grid if open
+    user.grid_close()
+    # End any open drags
+    user.mouse_drag_end()
 
 mouse: tracking.control_toggle()
 control off: user.mouse_sleep()
