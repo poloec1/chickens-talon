@@ -1,0 +1,6 @@
+list: user.claude_repo
+-
+# Spoken name: folder for "chat <name>".
+# For work repos on a work computer, copy this list into chickens-talon/private/
+# with an "os: mac" line under the list line, and add them there (it wins, and is git-ignored).
+talon: ~/.talon
